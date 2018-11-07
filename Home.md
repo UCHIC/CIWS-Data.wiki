@@ -1,4 +1,4 @@
-Welcome to the CIWS-Visualization wiki! Pages within this wiki are as follows:
+Welcome to the CIWS-Visualization wiki Home Page! Pages within this wiki are as follows:
 * Project Summary - Description of project objectives and methods for accomplishing objectives
 * Metering - In-depth explanations of metering technologies used for data collection
 * Data - Provided data and breakdown of data formatting
